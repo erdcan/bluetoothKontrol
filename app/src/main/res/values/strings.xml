@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BT Kontrol</string>
+    <string name="scan_devices">Cihaz Tara</string>
+    <string name="control">Kontrol Paneli</string>
+    <string name="connect">Bağlan</string>
+    <string name="disconnect">Bağlantıyı Kes</string>
+    <string name="forward">İleri</string>
+    <string name="backward">Geri</string>
+    <string name="left">Sol</string>
+    <string name="right">Sağ</string>
+    <string name="stop">Dur</string>
+</resources>
